@@ -7,7 +7,7 @@ My background spans RTL, FPGA and SoC design, VLSI test/ATPG, EDA software and M
 
 ## Featured projects
 
-- **[ADS_SoC_Demo](https://github.com/chinthana-w/ADS_SoC_Demo)**: SoC design on a Zynq 7000 FPGA. A MicroBlaze core controls a system that applies a 7×7 convolution to a 1920×1080 video stream in real time, using custom SIMD cores with DMA-managed buffering.
+- **[ADS_SoC_Demo](https://github.com/chinthana-w/ADS_SoC_Demo)**: Vivado 2018.2 ZC706 (xc7z045) Zynq design that moves 10-bit Y/CbCr video through FIFOs and a custom AXI memory slave.
 - **[s-imply](https://github.com/chinthana-w/s-imply)**: Topology-aware justification oracle for digital circuits, using multi-path transformers and 3-valued logic. It plugs AI-based justification into the PODEM backtrace loop and is evaluated on ISCAS benchmark circuits. Graduate research, 2025 – Aug 2026.
 - **[effect-cause-vlsi](https://github.com/chinthana-w/effect-cause-vlsi)**: C tool that generates input stimuli for effect-cause analysis in VLSI diagnosis, with ISCAS benchmark circuits.
 - **[podem-cpp](https://github.com/chinthana-w/podem-cpp)**: C implementation of PODEM test-pattern generation with fault simulation, including ISCAS benchmark circuits.
