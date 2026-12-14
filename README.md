@@ -27,4 +27,3 @@ My background spans RTL, FPGA and SoC design, VLSI test/ATPG, EDA software and M
 
 - 🌐 Website: [chinthana-w.github.io](https://chinthana-w.github.io)
 - 💼 LinkedIn: [linkedin.com/in/chinthanaw](https://www.linkedin.com/in/chinthanaw/)
-- ✉️ Email: [cwimalasuriya@gmail.com](mailto:cwimalasuriya@gmail.com)
